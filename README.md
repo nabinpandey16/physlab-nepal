@@ -30,6 +30,11 @@ These public repositories contain existing development modules. Their inclusion 
 | Digital logic and flip-flops | [Repository](https://github.com/nabinpandey16/jk-flip-flop-virtual-lab) |
 | Low-frequency response | [Repository](https://github.com/nabinpandey16/low-frequency-response-virtual-lab) |
 | Nuclear radiation | [Repository](https://github.com/nabinpandey16/nuclear-radiation-virtual-lab) |
+| Quantum tunneling | [Repository](https://github.com/nabinpandey16/quantum-tunneling-virtual-lab) |
+| Michelson interferometer | [Repository](https://github.com/nabinpandey16/michelson-interferometer-virtual-lab) |
+| Electron e/m | [Repository](https://github.com/nabinpandey16/electron-em-virtual-lab) |
+| Millikan oil drop | [Repository](https://github.com/nabinpandey16/millikan-oil-drop-virtual-lab) |
+| Photoelectric effect | [Repository](https://github.com/nabinpandey16/photoelectric-effect-virtual-lab) |
 
 ## AI lowers the barrier, not the scientific standard
 
