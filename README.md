@@ -28,6 +28,8 @@ These public repositories contain existing development modules. Their inclusion 
 | Differential amplifier | [Repository](https://github.com/nabinpandey16/differential-amplifier-virtual-lab) |
 | LCR parallel resonance | [Repository](https://github.com/nabinpandey16/lcr-parallel-virtual-lab) |
 | Digital logic and flip-flops | [Repository](https://github.com/nabinpandey16/jk-flip-flop-virtual-lab) |
+| Low-frequency response | [Repository](https://github.com/nabinpandey16/low-frequency-response-virtual-lab) |
+| Nuclear radiation | [Repository](https://github.com/nabinpandey16/nuclear-radiation-virtual-lab) |
 
 ## AI lowers the barrier, not the scientific standard
 
